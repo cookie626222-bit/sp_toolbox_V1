@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "sptoolbox",
+  "version": "1.0.0",
+  "name": "Singleplayer Toolbox",
+  "description": "Finder, ore X-ray and practice tools. Singleplayer only.",
+  "environment": "client",
+  "mixins": ["sptoolbox.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21" }
+}
